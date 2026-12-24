@@ -1,0 +1,525 @@
+{
+  "data_quality": {
+    "rows": 16598,
+    "missing_year": 271,
+    "unknown_publisher": 261,
+    "with_critic": 8042,
+    "with_user_score": 7491,
+    "with_esrb": 9826,
+    "platforms": 31,
+    "publishers": 578,
+    "genres": 12,
+    "year_min": 1980,
+    "year_max": 2020,
+    "rows_after_2015": 348,
+    "total_sales_m": 8915.9
+  },
+  "market": {
+    "peak_year": 2008,
+    "peak_sales_m": 678.5,
+    "peak_games_year": 2009,
+    "peak_games": 1431,
+    "mean_per_game_1985_1994": 2.151,
+    "mean_per_game_2006_2015": 0.513,
+    "jp_share_1990s": 0.291,
+    "jp_share_2010s": 0.116,
+    "region_share": {
+      "NA": 0.493,
+      "EU": 0.273,
+      "JP": 0.145,
+      "Other": 0.089
+    }
+  },
+  "concentration": {
+    "gini": 0.715,
+    "top1_share": 0.21,
+    "top10_share": 0.589,
+    "bottom50_share": 0.065,
+    "median_sales_m": 0.17,
+    "mean_sales_m": 0.537,
+    "share_of_games_under_100k": 0.346,
+    "hit_share_games": 0.125,
+    "hit_share_sales": 0.641
+  },
+  "location_quotient": {
+    "Aksiyon": {
+      "NA": 1.02,
+      "EU": 1.1,
+      "JP": 0.63,
+      "Other": 1.2
+    },
+    "Bulmaca": {
+      "NA": 1.03,
+      "EU": 0.76,
+      "JP": 1.62,
+      "Other": 0.57
+    },
+    "Dövüş": {
+      "NA": 1.01,
+      "EU": 0.83,
+      "JP": 1.34,
+      "Other": 0.91
+    },
+    "Karışık": {
+      "NA": 1.03,
+      "EU": 0.98,
+      "JP": 0.92,
+      "Other": 1.04
+    },
+    "Macera": {
+      "NA": 0.9,
+      "EU": 0.98,
+      "JP": 1.51,
+      "Other": 0.79
+    },
+    "Nişancı": {
+      "NA": 1.14,
+      "EU": 1.11,
+      "JP": 0.25,
+      "Other": 1.11
+    },
+    "Platform": {
+      "NA": 1.09,
+      "EU": 0.89,
+      "JP": 1.09,
+      "Other": 0.69
+    },
+    "Rol yapma": {
+      "NA": 0.72,
+      "EU": 0.74,
+      "JP": 2.62,
+      "Other": 0.72
+    },
+    "Simülasyon": {
+      "NA": 0.95,
+      "EU": 1.06,
+      "JP": 1.12,
+      "Other": 0.9
+    },
+    "Spor": {
+      "NA": 1.04,
+      "EU": 1.04,
+      "JP": 0.7,
+      "Other": 1.13
+    },
+    "Strateji": {
+      "NA": 0.8,
+      "EU": 0.95,
+      "JP": 1.95,
+      "Other": 0.73
+    },
+    "Yarış": {
+      "NA": 1.0,
+      "EU": 1.19,
+      "JP": 0.54,
+      "Other": 1.18
+    }
+  },
+  "publisher_hhi": {
+    "mean": 941,
+    "max": 1836,
+    "max_year": 2006
+  },
+  "top_publishers": [
+    {
+      "publisher": "Nintendo",
+      "share": 0.2,
+      "games": 703,
+      "hit_rate": 0.482
+    },
+    {
+      "publisher": "Electronic Arts",
+      "share": 0.125,
+      "games": 1351,
+      "hit_rate": 0.255
+    },
+    {
+      "publisher": "Activision",
+      "share": 0.082,
+      "games": 975,
+      "hit_rate": 0.165
+    },
+    {
+      "publisher": "Sony Computer Entertainment",
+      "share": 0.068,
+      "games": 683,
+      "hit_rate": 0.22
+    },
+    {
+      "publisher": "Ubisoft",
+      "share": 0.053,
+      "games": 921,
+      "hit_rate": 0.125
+    },
+    {
+      "publisher": "Take-Two Interactive",
+      "share": 0.045,
+      "games": 413,
+      "hit_rate": 0.22
+    },
+    {
+      "publisher": "THQ",
+      "share": 0.038,
+      "games": 715,
+      "hit_rate": 0.122
+    },
+    {
+      "publisher": "Konami Digital Entertainment",
+      "share": 0.032,
+      "games": 832,
+      "hit_rate": 0.075
+    },
+    {
+      "publisher": "Sega",
+      "share": 0.031,
+      "games": 639,
+      "hit_rate": 0.116
+    },
+    {
+      "publisher": "Namco Bandai Games",
+      "share": 0.028,
+      "games": 932,
+      "hit_rate": 0.056
+    }
+  ],
+  "lifecycle": {
+    "platforms": 16,
+    "median_peak_year": 3.0,
+    "median_years_to_half_sales": 3.0,
+    "share_first_5_years_median": 0.7223861524553081
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Oyunların Japonya'dan aldığı satış payı türe göre farklıdır",
+      "test": "Kruskal–Wallis H",
+      "statistic": 1809.1008457760715,
+      "p_value": 0.0,
+      "effect_name": "ε²",
+      "effect": 0.10900824570836777,
+      "effect_ci": null,
+      "n": 16597,
+      "interpretation": "Türün açıkladığı sıra varyansı: %10,9 (orta etki). Japonya payı medyanı en yüksek tür Macera (%94), en düşük tür Yarış (%0).",
+      "p_holm": 0.0
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Rol yapma oyunlarının Japonya payı diğer türlerden yüksektir",
+      "test": "Mann–Whitney U (tek yönlü)",
+      "statistic": 15566841.5,
+      "p_value": 2.334482135658207e-178,
+      "effect_name": "Cliff's δ",
+      "effect": 0.3848152795777209,
+      "effect_ci": null,
+      "n": 16597,
+      "interpretation": "δ = 0,38 (orta etki): rastgele bir rol yapma oyununun Japonya payının, rastgele başka bir oyununkinden yüksek çıkma olasılığı, düşük çıkma olasılığını 38 puan aşıyor. Medyan Japonya payı: rol yapma %42 (%95 GA %37–%47), diğer türler %0.",
+      "p_holm": 9.337928542632828e-178
+    },
+    {
+      "id": "H3",
+      "hypothesis": "Eleştirmen puanı ile küresel satış arasında pozitif ilişki vardır",
+      "test": "Spearman ρ",
+      "statistic": 0.39497466596386266,
+      "p_value": 1.7328366811316906e-298,
+      "effect_name": "ρ",
+      "effect": 0.39497466596386266,
+      "effect_ci": [
+        0.37462032762723485,
+        0.4138768083999155
+      ],
+      "n": 8042,
+      "interpretation": "ρ = 0,39 (%95 bootstrap GA 0,37–0,41): orta düzeyde, tutarlı pozitif bir sıra ilişkisi. Yüksek puan satışla birlikte gider; ancak nedensellik için kontrol değişkenli regresyona bakılmalı (bkz. model).",
+      "p_holm": 8.664183405658453e-298
+    },
+    {
+      "id": "H4",
+      "hypothesis": "Eleştirmen puanı satışla, kullanıcı puanından daha güçlü ilişkilidir",
+      "test": "Bağımlı korelasyon farkı (bootstrap)",
+      "statistic": 0.22528670943271725,
+      "p_value": 0.001,
+      "effect_name": "Δρ",
+      "effect": 0.22528670943271725,
+      "effect_ci": [
+        0.20335904875179003,
+        0.2480334546488285
+      ],
+      "n": 6928,
+      "interpretation": "Eleştirmen puanı ρ = 0,38, kullanıcı puanı ρ = 0,16; fark 0,23 (%95 GA 0,20–0,25). Olası açıklama: eleştirmen puanı çıkışta (satın alma kararından önce) yayımlanırken kullanıcı puanları büyük ölçüde oyun alındıktan sonra birikiyor.",
+      "p_holm": 0.002
+    },
+    {
+      "id": "H5",
+      "hypothesis": "Nintendo platformlarında Nintendo'nun kendi oyunları üçüncü taraf oyunlardan çok satar",
+      "test": "Mann–Whitney U (tek yönlü)",
+      "statistic": 3181080.5,
+      "p_value": 1.5933828561262437e-161,
+      "effect_name": "Cliff's δ",
+      "effect": 0.6250701467455868,
+      "effect_ci": null,
+      "n": 6272,
+      "interpretation": "δ = 0,63 (büyük etki). Medyan Nintendo oyunu 0,90 M, medyan üçüncü taraf oyunu 0,14 M kopya satıyor: 6,4 kat fark.",
+      "p_holm": 4.780148568378731e-161
+    },
+    {
+      "id": "H6",
+      "hypothesis": "Yayıncı pazarındaki yoğunlaşma (HHI) zaman içinde monoton bir eğilim gösterir",
+      "test": "Mann–Kendall (Kendall τ)",
+      "statistic": -0.1904761904761905,
+      "p_value": 0.2422003751553922,
+      "effect_name": "τ",
+      "effect": -0.1904761904761905,
+      "effect_ci": null,
+      "n": 21,
+      "interpretation": "τ = -0,19: zayıf ve istatistiksel olarak anlamsız azalan eğilim. Ortalama HHI ilk 5 yılda 1.131, son 5 yılda 847; ABD Adalet Bakanlığı ölçütüyle 1.500 altı 'yoğun olmayan' pazar demek. Yoğunlaşma, bir trend izlemek yerine Pokémon (1996) ve Wii Sports (2006) gibi tekil dev çıkışlarla sıçrıyor.",
+      "p_holm": 0.2422003751553922
+    }
+  ],
+  "regression": {
+    "n": 6791,
+    "r2": 0.373,
+    "adj_r2": 0.371,
+    "effects_pct": {
+      "C(Genre_TR)[T.Bulmaca]": {
+        "pct": -43.0,
+        "lo": -55.9,
+        "hi": -26.3,
+        "p": 1.8555950002729004e-05
+      },
+      "C(Genre_TR)[T.Dövüş]": {
+        "pct": -3.3,
+        "lo": -14.0,
+        "hi": 8.7,
+        "p": 0.5726213973208037
+      },
+      "C(Genre_TR)[T.Karışık]": {
+        "pct": 12.4,
+        "lo": -2.2,
+        "hi": 29.3,
+        "p": 0.09978527246194327
+      },
+      "C(Genre_TR)[T.Macera]": {
+        "pct": -43.1,
+        "lo": -50.9,
+        "hi": -34.1,
+        "p": 5.985639163685797e-14
+      },
+      "C(Genre_TR)[T.Nişancı]": {
+        "pct": 0.2,
+        "lo": -8.8,
+        "hi": 10.1,
+        "p": 0.9662974272318379
+      },
+      "C(Genre_TR)[T.Platform]": {
+        "pct": -4.1,
+        "lo": -15.5,
+        "hi": 8.9,
+        "p": 0.5202130098357953
+      },
+      "C(Genre_TR)[T.Rol yapma]": {
+        "pct": -8.1,
+        "lo": -16.7,
+        "hi": 1.3,
+        "p": 0.08957669575094448
+      },
+      "C(Genre_TR)[T.Simülasyon]": {
+        "pct": 14.7,
+        "lo": -1.4,
+        "hi": 33.4,
+        "p": 0.07622162789865183
+      },
+      "C(Genre_TR)[T.Spor]": {
+        "pct": -25.9,
+        "lo": -32.3,
+        "hi": -18.9,
+        "p": 6.432984151895615e-11
+      },
+      "C(Genre_TR)[T.Strateji]": {
+        "pct": -44.9,
+        "lo": -52.7,
+        "hi": -35.8,
+        "p": 1.8724789155213533e-14
+      },
+      "C(Genre_TR)[T.Yarış]": {
+        "pct": -15.3,
+        "lo": -24.2,
+        "hi": -5.3,
+        "p": 0.0035948398164883854
+      },
+      "C(Maker)[T.Nintendo]": {
+        "pct": -20.2,
+        "lo": -25.8,
+        "hi": -14.2,
+        "p": 1.3612119238378477e-09
+      },
+      "C(Maker)[T.Microsoft]": {
+        "pct": -27.4,
+        "lo": -32.2,
+        "hi": -22.3,
+        "p": 4.52377466729249e-20
+      },
+      "C(Maker)[T.PC]": {
+        "pct": -85.4,
+        "lo": -87.1,
+        "hi": -83.6,
+        "p": 3.804762529718375e-227
+      },
+      "Handheld[T.True]": {
+        "pct": -29.1,
+        "lo": -34.4,
+        "hi": -23.4,
+        "p": 2.560746300440617e-18
+      },
+      "critic10": {
+        "pct": 53.0,
+        "lo": 48.9,
+        "hi": 57.2,
+        "p": 6.439748314779857e-207
+      },
+      "UserScore": {
+        "pct": -10.8,
+        "lo": -13.1,
+        "hi": -8.4,
+        "p": 6.4652938165646534e-18
+      },
+      "pub_hit_pct": {
+        "pct": 3.5,
+        "lo": 3.2,
+        "hi": 3.7,
+        "p": 2.907744334540392e-133
+      },
+      "year_c": {
+        "pct": 2.7,
+        "lo": 1.9,
+        "hi": 3.5,
+        "p": 1.227317003402936e-11
+      }
+    }
+  },
+  "hit_model": {
+    "train": {
+      "years": [
+        2000,
+        2010
+      ],
+      "n": 10467,
+      "hit_rate": 0.1128
+    },
+    "test": {
+      "years": [
+        2011,
+        2015
+      ],
+      "n": 3538,
+      "hit_rate": 0.121
+    },
+    "best": "Gradyan artırma (HistGB)",
+    "metrics": {
+      "Referans: yayıncının geçmiş hit oranı": {
+        "roc_auc": 0.8104,
+        "pr_auc": 0.3272,
+        "brier": 0.0925,
+        "precision_at_10": 0.4023,
+        "lift_at_10": 3.3253
+      },
+      "Lojistik regresyon": {
+        "roc_auc": 0.8653,
+        "pr_auc": 0.536,
+        "brier": 0.0768,
+        "precision_at_10": 0.5722,
+        "lift_at_10": 4.7303
+      },
+      "Gradyan artırma (HistGB)": {
+        "roc_auc": 0.8925,
+        "pr_auc": 0.5729,
+        "brier": 0.0729,
+        "precision_at_10": 0.5722,
+        "lift_at_10": 4.7303
+      }
+    },
+    "subgroup": {
+      "with_critic": {
+        "roc_auc": 0.8573,
+        "pr_auc": 0.6333,
+        "brier": 0.1178,
+        "precision_at_10": 0.7707,
+        "lift_at_10": 3.5484
+      },
+      "without_critic": {
+        "roc_auc": 0.868,
+        "pr_auc": 0.265,
+        "brier": 0.0372,
+        "precision_at_10": 0.2092,
+        "lift_at_10": 4.7319
+      }
+    },
+    "importance": [
+      {
+        "feature": "Eleştirmen puanı",
+        "mean": 0.3001,
+        "std": 0.006
+      },
+      {
+        "feature": "Yayıncının geçmiş ort. satışı",
+        "mean": 0.1848,
+        "std": 0.0117
+      },
+      {
+        "feature": "Platform üreticisi",
+        "mean": 0.0271,
+        "std": 0.0058
+      },
+      {
+        "feature": "Konsol nesli",
+        "mean": 0.0234,
+        "std": 0.0035
+      },
+      {
+        "feature": "Taşınabilir konsol",
+        "mean": 0.0174,
+        "std": 0.0072
+      },
+      {
+        "feature": "Tür",
+        "mean": 0.0138,
+        "std": 0.0041
+      },
+      {
+        "feature": "ESRB sınıfı",
+        "mean": 0.0047,
+        "std": 0.0066
+      },
+      {
+        "feature": "Birinci taraf",
+        "mean": 0.0004,
+        "std": 0.0002
+      },
+      {
+        "feature": "Platformun yaşı",
+        "mean": -0.0,
+        "std": 0.0034
+      },
+      {
+        "feature": "Eleştirmen puanı var mı",
+        "mean": -0.0007,
+        "std": 0.002
+      },
+      {
+        "feature": "Yayıncının geçmiş hit oranı",
+        "mean": -0.0064,
+        "std": 0.005
+      },
+      {
+        "feature": "Yayıncı deneyimi (oyun sayısı)",
+        "mean": -0.0129,
+        "std": 0.0033
+      }
+    ],
+    "best_metrics": {
+      "roc_auc": 0.8925,
+      "pr_auc": 0.5729,
+      "brier": 0.0729,
+      "precision_at_10": 0.5722,
+      "lift_at_10": 4.7303
+    }
+  }
+}
